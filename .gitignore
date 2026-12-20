@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+wheels/
+models/
+회의록/
+bench/
+tests/_tmp/
+*.gguf
+*.exe
